@@ -1,0 +1,72 @@
+/* Colores principales de CHIWEARS */
+:root {
+    --crema: #F4F0D9;
+    --verde: #174D30;
+    --oliva: #647D43;
+    --marron: #B87938;
+    --negro: #171B19;
+}
+
+/* Estilos generales */
+body {
+    background-color: var(--crema);
+    color: var(--negro);
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+/* Cabecera */
+header {
+    background-color: var(--verde);
+    color: var(--crema);
+    text-align: center;
+    padding: 25px;
+}
+
+/* Menú de navegación */
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 0;
+}
+
+nav a {
+    color: var(--crema);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: var(--marron);
+}
+
+/* Contenido principal */
+main {
+    padding: 30px;
+    text-align: center;
+}
+
+section {
+    margin-bottom: 40px;
+}
+
+/* Tarjetas de categorías */
+article {
+    background-color: white;
+    border-left: 6px solid var(--oliva);
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 500px;
+    border-radius: 12px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+}
+
+/* Pie de página */
+footer {
+    background-color: var(--verde);
+    color: var(--crema);
+    text-align: center;
+    padding: 20px;
+}
