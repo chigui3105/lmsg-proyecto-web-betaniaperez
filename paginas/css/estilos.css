@@ -70,3 +70,26 @@ footer {
     text-align: center;
     padding: 20px;
 }
+
+/*Logotipo de CHIWEARS*/
+.logo{
+    display: flex;
+align-items: center;
+justify-content: center;
+gap:15px;
+}
+
+.logo img {
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+    border-radius: 50%;
+}
+
+
+
+
+
+
+
+ 
